@@ -1,0 +1,98 @@
+body{
+    background-image: url("background4.png");
+    background-attachment:fixed;
+    background-color: black;
+    
+    margin: 10px;
+}
+h1{
+    color: white;
+    font-family: "Press Start 2P", "consolas", sans-serif;
+}
+p{
+    background-color: blue; 
+    color: azure;
+    font-family: "consolas", sans-serif;
+    border-top-style: outset;
+    border-top-color: blueviolet;
+}
+#p2{
+    color:black;
+    font-style: italic;
+    font-weight: bold;
+    border-style:double;
+    border-color: chartreuse;
+    border-width: 10px;
+    border-radius: 15px;
+    padding-left: 5px;
+    text-shadow: 2px 2px 2px grey;
+}
+#p3{
+    color: brown;
+    font-style: italic;
+    font-weight: bold;
+    border-style:double;
+    border-color: chartreuse;
+    border-width: 10px;
+    border-radius: 15px;
+    padding-left: 5px;
+    text-shadow: 2px 2px 2px grey;
+}
+.odd{
+    color: black;
+    float: left;
+    position: relative;
+    left: 520px;
+}
+.odd1{
+    float: left;
+    position: relative;
+    left:570px;
+}
+.even{
+    background-color: aqua;
+    float: right;
+    position: relative;
+    right: 480px;
+}
+a:visited{
+    color: white;
+}
+a:link{
+    color:red;
+}
+a:hover{
+    color: yellow;
+}
+#p2:hover{
+    box-shadow: 5px 5px 2px white;
+}
+button:hover{
+    color: red;
+}
+#button{
+    animation: A1;
+    animation-duration: 3s;
+    animation-iteration-count: 5
+    ;
+}
+@keyframes A1{
+    50%{margin-left: 200px;}
+    to{margin-left: 10px;}
+}
+#box1{
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-family: "Press Start 2P", "consolas", sans-serif;
+    text-shadow: 10px, 0px, 0px;
+    box-shadow: 5px, 5px, 0px;
+}
+.login{
+    float: left;
+    position: relative;
+    left: 500px;
+}
+.img2{
+    position: relative;
+    left: 415px;
+}
